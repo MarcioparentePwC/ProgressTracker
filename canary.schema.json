@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RepositoryHealth",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["branch", "latestCommitSubject", "status"],
+  "properties": {
+    "branch": {"type": "string", "minLength": 1},
+    "latestCommitSubject": {"type": "string", "minLength": 1},
+    "status": {"const": "pipeline test passed"}
+  }
+}

@@ -1,0 +1,5 @@
+Timestamp: 2026-12-23T16:20:32Z
+Branch: contract/pipeline-canary
+Skill: dj-pdlc-contract
+Status: IN_REVIEW_EXTERNAL
+Artifacts: docs/architecture/pipeline-canary.md; canary.schema.json
