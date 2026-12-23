@@ -1,0 +1,3 @@
+Timestamp: 2026-12-23T16:26:12Z
+Status: unavailable
+Reason: no Chromium, browser, or Playwright package/tool is installed in the host.

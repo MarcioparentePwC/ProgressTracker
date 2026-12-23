@@ -1,0 +1,9 @@
+Timestamp: 2026-12-23T16:26:12Z
+Skill: dj-pdlc-ship
+Branch: test/pipeline-canary
+Commit: 52b6420
+Status: BLOCKED_NOT_MERGED
+Reason: implementation PR 3 is not merged, and ship requires merged code and review evidence.
+Local proof: python3 -m http.server 8765 --bind 127.0.0.1
+Local output: curl index.html and canary.json succeeded; JSON fields verified manually.
+Screenshot: unavailable (no Chromium/Playwright/browser screenshot tool installed).

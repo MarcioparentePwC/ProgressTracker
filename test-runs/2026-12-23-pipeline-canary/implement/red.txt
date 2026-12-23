@@ -1,0 +1,20 @@
+E
+======================================================================
+ERROR: test_static_canary_contract (test_canary.CanaryTest.test_static_canary_contract)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspaces/ProgressTracker/.worktrees/pipeline-canary/test_canary.py", line 9, in test_static_canary_contract
+    data = json.loads((root / "canary.json").read_text())
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/codespace/.python/current/lib/python3.14/pathlib/__init__.py", line 787, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.python/current/lib/python3.14/pathlib/__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspaces/ProgressTracker/.worktrees/pipeline-canary/canary.json'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (errors=1)
