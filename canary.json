@@ -1,0 +1,5 @@
+{
+  "branch": "test/pipeline-canary",
+  "latestCommitSubject": "test(canary): publish pipeline health page",
+  "status": "pipeline test passed"
+}

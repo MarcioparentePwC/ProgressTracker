@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Repository health canary</title>
+  <style>
+    body { font-family: sans-serif; max-width: 48rem; margin: 3rem auto; }
+    dt { font-weight: bold; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Repository health canary</h1>
+  <dl>
+    <dt>Branch</dt><dd id="branch"></dd>
+    <dt>Latest commit subject</dt><dd id="subject"></dd>
+    <dt>Status</dt><dd id="status"></dd>
+  </dl>
+  <script>
+    fetch("canary.json")
+      .then(response => response.json())
+      .then(data => {
+        document.querySelector("#branch").textContent = data.branch;
+        document.querySelector("#subject").textContent = data.latestCommitSubject;
+        document.querySelector("#status").textContent = data.status;
+      });
+  </script>
+</body>
+</html>

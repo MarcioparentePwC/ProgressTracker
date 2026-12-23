@@ -1,0 +1,9 @@
+Timestamp: 2026-12-23T16:26:12Z
+Branch: test/pipeline-canary
+Commit: 52b6420
+Catch-up: BLOCKED (bun unavailable; facts.ts missing)
+Pipeline: start=passed; catch-up=blocked; intent=executed-draft; brainstorm=executed-draft; prd=executed-draft; architecture=executed-draft; breakdown=executed-issue-created; contract=executed-pr-open; implement=passed-local; ship=blocked-not-merged; maintain=blocked-no-live-system
+GitHub issue: https://github.com/MarcioparentePwC/ProgressTracker/issues/1
+Contract PR: https://github.com/MarcioparentePwC/ProgressTracker/pull/2
+Implementation PR: https://github.com/MarcioparentePwC/ProgressTracker/pull/3
+Screenshot: unavailable; no Chromium/Playwright/browser screenshot tool is installed

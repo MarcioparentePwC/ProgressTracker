@@ -1,0 +1,6 @@
+Timestamp: 2026-12-23T16:26:12Z
+Skill: dj-pdlc-maintain
+Branch: test/pipeline-canary
+Commit: 52b6420
+Status: BLOCKED_NO_LIVE_SYSTEM
+Reason: ship is blocked/not merged, so no live system or stable baseline exists for control bands.

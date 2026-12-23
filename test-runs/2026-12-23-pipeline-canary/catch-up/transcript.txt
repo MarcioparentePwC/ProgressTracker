@@ -1,0 +1,8 @@
+## Catch-up transcript
+timestamp=2026-12-23T16:15:10Z
+command: bun .claude/skills/dj-pdlc-catch-up/facts.ts
+exit: 127 (bun: command not found)
+command: test -f .claude/skills/dj-pdlc-catch-up/facts.ts
+facts.ts missing
+status: BLOCKED
+reason: required catch-up runner facts.ts is missing and bun is unavailable; no manual catch-up summary substituted

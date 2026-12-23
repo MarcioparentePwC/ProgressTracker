@@ -1,0 +1,11 @@
+## Start transcript
+timestamp=2026-12-23T16:15:10Z
+command: git branch --show-current
+output: main
+command: git symbolic-ref --short refs/remotes/origin/HEAD
+output: origin/main
+command: git status --short --branch
+## main...origin/main
+?? test-runs/
+route: default branch with no in-flight work -> dj-pdlc-catch-up
+test sizing: disposable repository-health canary; user requested the full pipeline test explicitly
